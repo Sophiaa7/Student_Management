@@ -1,13 +1,3 @@
-
-## How to Run
-
-### 1. Database Setup
-
-```bash
-# Run this in MySQL Workbench or terminal
-mysql -u root -p < student_management.sql
-
-streamlit
+flask
 mysql-connector-python
-pandas
-plotly
+python-dotenv
