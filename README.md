@@ -1,6 +1,6 @@
-# 🎓 StudentHub - Student Management System
+#  StudentHub - Student Management System
 
-A full-stack Student Management System built with **MySQL** and **Python (Streamlit)**.
+A full-stack Student Management System built with MySQL and Python (Streamlit).
 
 ## Features
 
@@ -21,9 +21,9 @@ A full-stack Student Management System built with **MySQL** and **Python (Stream
 
 ## Tech Stack
 
-- **Database**: MySQL 8.0+
-- **Backend**: Python + mysql-connector-python
-- **Frontend**: Streamlit
-- **Visualization**: Plotly
+- Database: MySQL 8.0+
+- Backend: Python + mysql-connector-python
+- Frontend: Streamlit
+- Visualization: Plotly
 
 ## Project Structure
